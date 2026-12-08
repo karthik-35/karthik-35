@@ -4,13 +4,15 @@
 
 Software Engineering · AI/ML · Agentic Systems
 
+**Previously @ HP Inc. | Building reliable AI, backend, ML, and systems projects**
+
 I build AI applications, backend services, and systems tools with an emphasis on reliable execution, testing, and reproducibility. Previously, I was a Wireless Systems & AI/ML Intern at HP Inc.
 
-**Current focus:** Google Summer 2027 SWE internship project search and team matching.
+**Current focus:** Reliable agentic AI systems, AI infrastructure, backend engineering, and applied ML.
 
 ## Experience
 
-**HP Inc. — Wireless Systems & AI/ML Intern**
+**HP Inc. — Wireless Systems & AI/ML Intern · May 2026 – Aug 2026**
 
 - Developed BLE proximity detection and device-ranking logic in C++ using RSSI signal processing for a Windows device-sharing application, enabling proximity-based discovery and ranking of nearby devices.
 - Improved ranking stability by implementing signal filtering, hysteresis, and debouncing to reduce RSSI noise and unnecessary device-order changes.
@@ -30,16 +32,13 @@ I build AI applications, backend services, and systems tools with an emphasis on
 
 Each featured repository includes automated tests and GitHub Actions workflows.
 
-## More Projects
-
-**Speech & local inference:** [Local Whisper](https://github.com/karthik-35/local-whisper) — resumable Apple Silicon transcription with checkpointing, isolated inference workers, and auditable exports.
-
 ## Technical Stack
 
-- **Languages:** Python · C++ · Swift · TypeScript
-- **Applications & data:** React · FastAPI · Flask · PostgreSQL · MySQL · pgvector
-- **ML & speech:** scikit-learn · whisper.cpp
-- **Engineering:** Docker · GitHub Actions
+- **Languages:** Python · C++ · Java · JavaScript · TypeScript · SQL · Swift
+- **AI/ML:** Agentic AI · LLM Applications · Generative AI · Applied Machine Learning · scikit-learn · Whisper / whisper.cpp
+- **Backend & APIs:** FastAPI · Flask · REST APIs · PostgreSQL · MySQL · pgvector
+- **Systems & Infrastructure:** Docker · GitHub Actions · Playwright · macOS / ScreenCaptureKit
+- **Areas:** AI Infrastructure · Backend Engineering · Software Systems · Speech-to-Text · Distributed Systems
 
 ## Currently Exploring
 
