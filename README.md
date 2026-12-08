@@ -12,8 +12,10 @@ I build AI applications, backend services, and systems tools with an emphasis on
 
 **HP Inc. — Wireless Systems & AI/ML Intern**
 
-- Contributed to C++ services for a Windows device-sharing application, including BLE proximity ranking and Protobuf/SDK integration.
-- Benchmarked Whisper speech-to-text models in Python, evaluating word error rate (WER), character error rate (CER), and latency.
+- Developed BLE proximity detection and device-ranking logic in C++ using RSSI signal processing for a Windows device-sharing application, enabling proximity-based discovery and ranking of nearby devices.
+- Improved ranking stability by implementing signal filtering, hysteresis, and debouncing to reduce RSSI noise and unnecessary device-order changes.
+- Integrated proximity data across C++ services, Protocol Buffers, JNI, SDK layers, and C#/.NET components to support end-to-end device-ranking features.
+- Built a reusable Python benchmarking pipeline for speech-recognition models across 7 medical datasets and 3,081 audio recordings, comparing WER, CER, and inference latency across Whisper models.
 
 ## Featured Projects
 
